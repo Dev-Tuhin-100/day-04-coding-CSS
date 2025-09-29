@@ -1,0 +1,39 @@
+h1{
+    color: aqua;
+    background-color: blue;
+    /* text-align: center; */
+    /* text-align: right; */
+    /* text-align: justify; */
+    text-decoration-line: overline;
+    text-decoration-line: line-through;
+    text-decoration-line: underline;
+    text-decoration-line: overline underline;
+    text-decoration-color: brown;
+    text-decoration-style: double;
+    text-decoration-style: dotted;
+    text-decoration-style: dashed;
+    text-decoration-style: wavy;
+    text-decoration-thickness: 1px;
+    text-decoration-thickness: auto;
+    /* text-decoration: none; */
+}
+
+h1{
+    text-transform: capitalize;
+    text-transform: lowercase;
+    text-transform: uppercase;
+}
+
+p{
+    text-indent: 100px;
+    letter-spacing: 2px;
+    line-height: 50px;
+    word-spacing: 10px;
+    /* white-space: nowrap; */
+}
+h2{
+    color: brown;
+    text-shadow: 2px 5px 10px black;
+    /* L/R,, T/B, Blur,, Colour  */
+    /* 1st left-right, top botton */
+}

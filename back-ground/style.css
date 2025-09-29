@@ -1,0 +1,53 @@
+/* syntax css */
+/* color 3 type 
+1. normal color
+2. hrxa color
+3. rgba color
+4. opacity */
+h1 {
+    color: whitesmoke;
+    background-color: tomato;
+    opacity:0.5;
+    background-color: #947373;
+    background-color: rgba(38, 9, 204, 0.5);
+}
+
+/* class selector || .name */
+/* background image */
+.frist_paragraph {
+    background-image: url("./bg01.jpg");
+    background-repeat: no-repeat;
+    background-repeat: repeat-x;
+    background-repeat: repeat-y;
+    background-repeat: repeat;
+    background-repeat: no-repeat;
+}
+
+/* background position */
+.frist_paragraph {
+    background-position: right center;
+    background-position: right bottom;
+    background-position: center top;
+    background-position: center center;
+    background-position: center bottom;
+    background-position: left top;
+    background-position: left center;
+    background-position: left bottom;
+    background-position: center top;
+}
+
+/* background attachment */
+.frist_paragraph {
+    background-attachment: fixed;
+    background-attachment: scroll;
+    background-size: 50%;
+    background-size: cover;
+    background-size: contain;
+    background-size: 100% 100%;
+}
+
+/* background shortcut */
+/* bg--colour bg-image,  Repet position*/
+.frist_paragraph {
+    background: blue url("./bg2.jpg") no-repeat 50% 50% / cover fixed;
+}

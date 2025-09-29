@@ -1,0 +1,57 @@
+/* font-family: "Roboto", sans-serif; */
+
+/* font-family: "Bitcount Prop Single Ink", system-ui; */
+
+.para1{
+    font-family: "Roboto", sans-serif;
+    font-size: 18px;
+    font-weight:700;
+    line-height: 25px;
+
+}
+
+.para2{
+    font-family: "Bitcount Prop Single Ink", system-ui;
+    /* font-style: italic; */
+    font-style: oblique;
+    font-variant: small-caps;
+    font-size: 1.5em;
+}
+.para3{
+    font: 900 20px "Roboto", sans-serif ;
+}
+
+
+  /* font: [font-style] [font-variant] [font-weight] [font-size]/[line-height] [font-family]; */
+
+
+/* Links css  */
+.para1 a{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    background-color: rgb(5, 5, 5);
+    font-size: 18px;
+    font-weight: 600;
+    /* font-family: "Bitcount Prop Single Ink", system-ui; */
+    padding: 20px 30px;
+    border-radius: 5px;
+}
+
+a:link{
+    color: black;
+}
+a:visited{
+    background-color: blanchedalmond
+    ;
+    color: brown;
+}
+a:hover{
+    background-color: aqua;
+}
+a:active{
+    color: rgb(255, 255, 255);
+}
+ul{
+    list-style-image: url(./bg01.jpg);
+    list-style-type: none;
+}
